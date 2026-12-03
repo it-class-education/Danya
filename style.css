@@ -1,0 +1,87 @@
+body {
+	 background-color: #f9f0e3;
+	 margin: 0;
+	 font-family: Georgia, serif;
+	 color: #4a2c2a;
+}
+
+.museumheader {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #b04b3e;
+	padding: 15px 30 px;
+	
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+
+.logo {
+	font-family: "Times New Roman", serif;
+	font-size: 28px;
+	font-weight: bold;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.navigation {
+	display: flex;
+	gap: 12px;
+}
+
+.navigation a  {
+	font-family: Roboto;
+	font-size: 18px;
+	color: black;
+	background-color: #f9f0e3;
+	border: 3px solid black;
+	border-radius: 16px;
+	padding: 8px 16px;
+	text-decoration: none;
+	
+	
+}
+ 
+.gop {
+	color: #b04b3e;
+	font-size: 36px;
+	text-align: center;
+}
+
+hr {
+	
+	border-top: 10px solid #b04b3e;
+	width: 50%;
+}
+
+.pog {
+	color: #b04b3e;
+	font-size: 18px;
+	text-align: center;
+}
+
+.gog {
+	color: #b04b3e;
+	font-size: 36px;
+	text-align: center;
+}
+
+.fog {
+	color: #b04b3e;
+	font-size: 16px;
+    padding-left: 400px;
+	background-color: #f2e3d3;
+}
+
+.sos {
+	color: #b04b3e;
+	font-size: 36px;
+	text-align: center;
+}
+
+.sop {
+	color: #b04b3e;
+	font-size: 18px;
+	text-align: center;
+}
